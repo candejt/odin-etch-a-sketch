@@ -10,7 +10,7 @@ function createGrid (size){
         div.classList.add("grid-item")
         div.style.flex=`0 0 ${space}%`
 
-        let currentOpacity=0
+        let currentOpacity=0.1
         div.style.opacity=currentOpacity
         div.addEventListener("mouseover", ()=>{
             const r=Math.floor(Math.random()*256)
